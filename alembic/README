@@ -1,0 +1,14 @@
+1.Generic single-database configuration.
+
+2.SQLalcehmy ORM used 
+
+3.Clerk is managing users session 
+
+4.Whenever a user signups using clerk , his data should be stored in our DB as well , 2 ways of doing it , an API call every time , or by using Webhook
+For now using API call ,because webhook wont be able to communivate with local host as app is not deployed , will have to expose localhost through tunneling
+for that
+
+5.Clerk passes JWT token which is checked by our backend , so only those requests that are sent with correct JWT token are accepted by backend , 
+by configuring CLERK_JWKS_URL in auth.py we verify token
+
+6. 
