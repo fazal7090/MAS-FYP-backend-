@@ -4,6 +4,7 @@ from app.routers import users
 from app.database import Base, engine
 from fastapi.middleware.cors import CORSMiddleware
 from app.routers import reports
+from app.routers import upload
 
 app = FastAPI(root_path="/api")
 
@@ -23,6 +24,7 @@ app.add_middleware(
 
 app.include_router(users.router)
 app.include_router(reports.router)
+app.include_router(upload.router)
 
 @app.get("/")
 def read_root():
