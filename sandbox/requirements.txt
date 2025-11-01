@@ -1,0 +1,33 @@
+# Core
+requests
+Pillow
+matplotlib
+mpld3
+pandas
+numpy
+scipy
+scikit-learn
+
+# Visualization
+dash
+bokeh
+streamlit
+seaborn
+plotly
+ipywidgets
+
+# Data handling
+openpyxl
+pyarrow
+xlrd
+
+# Web / scraping
+beautifulsoup4
+lxml
+aiohttp
+
+# Utils
+tqdm
+loguru
+python-dotenv
+pyyaml

@@ -5,3 +5,4 @@ __pycache__/
 *.pyc
 .env
 alembic.ini
+zip_uploads/
